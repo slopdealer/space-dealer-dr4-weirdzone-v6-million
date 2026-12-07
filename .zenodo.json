@@ -1,0 +1,26 @@
+{
+  "title": "Four Dark AstroSpectroSB1 Red-Giant Binaries, Six Hierarchical Triples, and Six All-Sky Weird Islands Discovered Across 1.26 Million Gaia DR4 Stars (AS-027)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-027 (Slop Dealer Research Institute, Perth, WA, Australia). Scaling our multi-table Gaia DR4 anomaly survey past one million all-sky stars (1,259,580 unique sources fused across 16 Gaia DR4 tables, including radial-velocity epoch statistics, nonlinear astrometric accelerations, multiple-star hierarchical orbits, photometric flaring stars, emission-line stars, and spurious-signal diagnostics) isolates 12 visually verified, brand-new non-VSX astrophysical discoveries (zero overlap with AS-020, AS-025, AS-026, or gaiadr4.bhtwobodyorbit), resolves six coherent all-sky Weird Islands (0.0% clustering noise), and exposes Artifact Trap #9 in Gaia DR4 radial-velocity variability: - Four dark AstroSpectroSB1 red-giant binaries (M2 = 1.41-2.16 Msun, a0/a1 = 1.06-1.34): Combining Gaia DR4's joint astrometric+spectroscopic orbital inclinations with exact photocenter darkness ratios a0/a1 isolates four isolated, zero-reference red-giant orbits (DR4 5692552132327647104, 141718424526008704, 5711670577948454528, and 504849044591964288; three pulled uniquely from the 1-million-star sweep) whose dark companions sit squarely in the neutron-star and lower mass-gap regime (gof = -0.52 to -0.10). - Six bright hierarchical triples & eRASS1 X-ray/flaring accelerators (G = 10.8-13.7): Including SB2SB1 triple TYC 8148-729-1 (DR4 5513105856072463616) matched at 0.5\" in eROSITA eRASS1 X-rays, high-mass-function SB2SB1 triple TYC 8225-739-1, three inner-SB1 + 36-196 sigma outer nonlinear accelerating triples, and a 5-flare + 55 d SB1 + 1,376 d. Full interactive paper and figures: https://slopdealer.com/research/papers/as-027/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "multi-modal anomaly detection"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-027/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
