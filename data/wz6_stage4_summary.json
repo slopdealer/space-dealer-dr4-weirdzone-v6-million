@@ -1,0 +1,18 @@
+{
+  "n_total_stars_core": 260987,
+  "n_clean_wz6_core": 208279,
+  "n_baseline_train": 161560,
+  "n_gpu_models": 120,
+  "n_modalities": 6,
+  "n_hurdle_heads": 14,
+  "n_upfront_vetoes": 8,
+  "gpu_train_sec": 293.1,
+  "speedup_vs_v5": 2.65,
+  "baseline_S_joint_p99": 1.225,
+  "baseline_S_joint_p995": 1.48,
+  "baseline_S_joint_p999": 2.384,
+  "blind_25_controls_p99": 20,
+  "blind_25_controls_p999": 12,
+  "n_weird_islands": 6,
+  "elapsed_total_sec": 318.9
+}

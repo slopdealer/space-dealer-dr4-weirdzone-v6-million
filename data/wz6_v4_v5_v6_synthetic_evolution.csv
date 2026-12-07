@@ -1,0 +1,9 @@
+archetype,v6_rec1,v6_rec0p1,median_S_joint,v4_rec1,v4_rec0p1,v5_rec1,v5_rec0p1
+1_DarkBH_1ch_AMF,100.0,95.6,4.16,100.0,100.0,100.0,97.8
+2_RunawayWD_2ch_HV_XP,100.0,100.0,5.27,99.8,64.2,100.0,74.6
+3_DustCollision_2ch_IR_Vari,100.0,100.0,9.94,100.0,82.4,100.0,100.0
+4_WDPulsar_3ch_UV_ST_X,100.0,100.0,6.37,98.6,40.6,100.0,100.0
+5_Symbiotic_3ch_UV_IR_Vari,100.0,94.2,4.65,99.6,60.6,99.8,94.2
+6_MagWD_1ch_XP_Zeeman,100.0,99.6,4.62,26.0,0.4,99.0,0.0
+7_ArtifactTrap_AS023_Gonly,0.0,0.0,0.0,0.4,0.0,0.4,0.0
+8_ArtifactTrap_LowSNR_RVS,0.6,0.0,0.0,,,,

@@ -1,0 +1,13 @@
+{
+  "n_1m_sweep_stars": 998593,
+  "n_1m_sweep_clean": 954332,
+  "n_1m_rvs_vetoed": 96935,
+  "gpu_prescreen_sec": 21.75,
+  "stars_per_sec_gpu": 45918,
+  "n_top_funnel_enriched": 4000,
+  "n_top_funnel_non_vsx": 3267,
+  "n_top_funnel_Ntrip2": 15,
+  "n_top_funnel_Ntrip3": 0,
+  "n_top_funnel_erass1": 73,
+  "total_elapsed_sec": 95.7
+}
