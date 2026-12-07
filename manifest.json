@@ -10,13 +10,13 @@
     "data/wz6_blind_25_controls_scorecard.csv": "52b4e6651a37f4a4df359b88240e9ed97e5d5a0a8a3e0ed2efae76341f5dad73",
     "data/wz6_million_sweep_summary.json": "4d018875ec9b92774c1aaa87f54533d84fa4064d8a2bfe299eda39a1bdfd83ce",
     "data/wz6_stage4_summary.json": "7172f9b8e027faa4f87ffc569502aa8bc104e84a12b9f9908dac910ceb6c5cac",
-    "data/wz6_stage5_autopsy_table.csv": "d82349a67b6f85a69d0799a88576d867f2fcd8fa7574b2477439ca71104d49e5",
+    "data/wz6_stage5_autopsy_table.csv": "017004b15dc82acbd9f238606bc7dfddffa39441f825bec1f992dd1356d767d8",
     "data/wz6_synthetic_8class_benchmark.csv": "20baed0417589439e7b7722cbdc572cc60de7d43b4bdac8bc893fb138a9f6f29",
     "data/wz6_v4_v5_v6_synthetic_evolution.csv": "d1a0c4fc7a84dae4d5f980924f28b766c1fb7596860b544d4d42e5614923101f",
     "figures/fig1_weirdzone_v6_evolution_and_controls.png": "d7339293ec15c11b2e09de617a4863e470767679223575a2528d0e40467cc2c3",
     "figures/fig2_weirdzone_v6_six_islands_and_million_discoveries.png": "7393779c0774f74dd6f8fc6c247ac094a71ba504f34b2d134e046671cda4da9f",
     "figures/gold12_cutout_contact_sheet.png": "acab3d9459e7d22c425a83dfed79ca4dc27f6f89317793b2440121a75c395cc0",
-    "README.md": "e9a779be1b35c2b89be9a6741e4af63f3c76aefb0f0798c2ce9bdc256eb1cc59",
+    "README.md": "0b3fe8587c2200c7f1c663a7e40669ab4c7fa6a1eb8481d05b11e6367a8a700d",
     "verify_as027.py": "eb92898a455fc0fa8801415edac071ddcfdfceb1abd989414f276de113221ff9"
   }
 }
