@@ -3,6 +3,8 @@
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-027` | **Paper:** https://slopdealer.com/research/papers/as-027/ | **Zenodo DOI:** [10.5281/zenodo.24930466](https://doi.org/10.5281/zenodo.24930466) (Concept: [10.5281/zenodo.24930465](https://doi.org/10.5281/zenodo.24930465)) | **Published:** 2026-12-07
 
+> **Literature update (9 December 2026).** Prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -104,3 +106,12 @@ python verify_as027.py
 - **Published Exotic Controls & Prior Listings Credited:** Shen et al. (2018, *ApJ*, `D6-1/2/3`); Vennes et al. (2017, *Science*, `LP 40-365`); Raddi et al. (2019, *MNRAS*, `J1603-6613`); Marsh et al. (2016, *Nature*, `AR Sco`); Pelisoli et al. (2023, *Nature Astronomy*, `J1912-4410`); Wynn et al. (1997, *MNRAS*, `AE Aqr`); Hellier et al. (1987, `EX Hya`; 1993, `TV Col`); Casares et al. (1992, *Nature*, `V404 Cyg`); Caiazzo et al. (2021, *Nature*, `ZTF J1901+1458`); Kenworthy et al. (2023, *Nature*, `ASASSN-21qj`); Boyajian et al. (2016, *MNRAS*, `KIC 8462852`); Vennes et al. (2012, `CD-30 11223`); prior Galactic-halo exoplanet-population listing of `TIC 263176654` (`DR4 4631496645276178048`); Tycho-2 / UCAC4 / LSPM designations (`TYC 8148-729-1`, `TYC 8225-739-1`, `UCAC4 734-072888`, `LSPM J1029+5329`); prior ROSAT/EUVE identifications of blind validations `RX J0222.7-6022` and `EUVE J2238-20.6`.
 - **External Surveys & Statistical Methods:** Marocco et al. (2021, *ApJS*, `CatWISE2020`); Wright et al. (2010, *AJ*, `AllWISE`); Skrutskie et al. (2006, *AJ*, `2MASS`); Merloni et al. (2024, *A&A*, `eROSITA eRASS1` via NASA HEASARC); Bellm et al. (2019, *PASP*, `ZTF DR23`); Dey et al. (2019, *AJ*, `LS-DR10`); Chambers et al. (2016, `Pan-STARRS DR1`); `DSS2`; Watson et al. (2006, `AAVSO VSX`); Wenger et al. (2000, `SIMBAD`); Ledoit & Wolf (2004); Lakshminarayanan et al. (2017); McInnes et al. (2018, `UMAP`); Campello et al. (2013, `HDBSCAN`).
 - **Space Dealer Register Cross-References:** Register entry `AS-027` (Space Dealer Astronomy Programme, Slop Dealer Research Institute); related studies `AS-020`, `AS-023`, `AS-025`, `AS-026`, and `AS-028`.
+
+## Literature update (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 2 objects with a specific SIMBAD type or at least five references: **2** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5513105856072463616` | TYC 8148-729-1 | TYC 8148-729-1 | spectroscopic binary | 4 | Status unchanged. Named in the original text as TYC 8148-729-1. |
+| `2177446959071525632` | UCAC4 734-072888 | UCAC4 734-072888 | spectroscopic binary | 1 | Status unchanged. |
