@@ -7,6 +7,8 @@
 
 > **Literature update (9 December 2026).** Prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -117,3 +119,12 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | --- | --- | --- | --- | --- | --- |
 | `5513105856072463616` | TYC 8148-729-1 | TYC 8148-729-1 | spectroscopic binary | 4 | Status unchanged. Named in the original text as TYC 8148-729-1. |
 | `2177446959071525632` | UCAC4 734-072888 | UCAC4 734-072888 | spectroscopic binary | 1 | Status unchanged. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 2 objects of this study are affected: **1** is now listed as an independent recovery of an object in a published catalogue; for **1** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `141718424526008704` | Dark-Giant DR4 008704 | **Known Object (Independent Recovery)** (was Gold Discovery) | The photocentre ratio a0/a1 = 1.16 exceeds the physical limit of 1, which points to a parallax offset, so it does not show that the companion is dark. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.97 (+2.29, -1.29) solar masses from the Gaia DR3 velocity scatter. |
+| `1836066637519099008` | Triple DR4 099008 | Unchanged: Gold Discovery | The orbit and acceleration are Gaia DR4 catalogue solutions (Gaia Collaboration 2026). A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
