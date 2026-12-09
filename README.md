@@ -1,4 +1,6 @@
-# Four Dark AstroSpectroSB1 Red-Giant Binaries, Six Hierarchical Triples, and Six All-Sky Anomaly Populations Discovered Across 1.26 Million Gaia DR4 Stars (AS-027)
+# Gaia DR4 Anomaly Candidates Across 1.26 Million Stars: Red Giants with Massive Companions, Hierarchical Triple Solutions, and Six Anomaly Populations (AS-027)
+
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-027` | **Paper:** https://slopdealer.com/research/papers/as-027/ | **Zenodo DOI:** [10.5281/zenodo.24930466](https://doi.org/10.5281/zenodo.24930466) (Concept: [10.5281/zenodo.24930465](https://doi.org/10.5281/zenodo.24930465)) | **Published:** 2026-12-07
@@ -8,9 +10,9 @@
 ## Abstract
 
 
-Scaling our multi-table Gaia DR4 survey past one million all-sky stars (`1,259,580` unique sources fused across `16` Gaia DR4 tables, adding radial-velocity epoch statistics, nonlinear astrometric accelerations, multiple-star hierarchical orbits, photometric flaring stars, emission-line diagnostics, and spurious-signal flags) uncovers **12 visually verified, brand-new non-VSX discoveries** (zero overlap with `gaiadr4.bh_two_body_orbit`, `AS-020`, `AS-025`, or `AS-026`), resolves **six coherent all-sky anomaly populations** (`0.0%` clustering noise), and identifies a subtle radial-velocity template-mismatch systematic in `gaiadr4.vari_rad_vel_statistics`:
+Scaling our multi-table Gaia DR4 survey past one million all-sky stars (`1,259,580` unique sources fused across `16` Gaia DR4 tables, adding radial-velocity epoch statistics, nonlinear astrometric accelerations, multiple-star hierarchical orbits, photometric flaring stars, emission-line diagnostics, and spurious-signal flags) highlights **12 visually verified non-VSX candidates** (two are known Gaia DR3 binaries and six orbits are Gaia DR4 catalogue solutions) (zero overlap with `gaiadr4.bh_two_body_orbit`, `AS-020`, `AS-025`, or `AS-026`), resolves **six coherent all-sky anomaly populations** (`0.0%` clustering noise), and identifies a subtle radial-velocity template-mismatch systematic in `gaiadr4.vari_rad_vel_statistics`:
 
-- **Four dark `AstroSpectroSB1` red-giant binaries (`M_2 = 1.41-2.16 M_sun`, `a_0/a_1 = 1.06-1.34`):** Combining Gaia DR4's joint astrometric+spectroscopic orbital inclinations with exact photocenter darkness ratios `a_0/a_1` isolates four isolated, zero-reference red-giant orbits (`DR4 5692552132327647104`, `141718424526008704`, `5711670577948454528`, and `504849044591964288`; three discovered uniquely in the one-million-star sweep) whose invisible companions lie squarely in the neutron-star and lower mass-gap regime (`gof = -0.52` to `-0.10`).
+- **Four dark `AstroSpectroSB1` red-giant binaries (`M_2 = 1.41-2.16 M_sun`, `a_0/a_1 = 1.06-1.34`):** Combining Gaia DR4's joint astrometric+spectroscopic orbital inclinations with exact photocenter darkness ratios `a_0/a_1` isolates four isolated, zero-reference red-giant orbits (`DR4 5692552132327647104`, `141718424526008704`, `5711670577948454528`, and `504849044591964288`; three discovered uniquely in the one-million-star sweep) whose companions are about 1.4-2.2 M_sun for assumed giant masses; ratios above 1 are unphysical and reflect a parallax offset, so a faint stellar companion is not excluded (`gof = -0.52` to `-0.10`).
 - **Six bright hierarchical triples and `eRASS1` X-ray / flaring accelerators (`G = 10.8-13.7`):** Led by `SB2SB1` hierarchical triple `TYC 8148-729-1` (`DR4 5513105856072463616`) matched at `0.5"` in `eROSITA eRASS1` soft X-rays, high-mass-function `SB2SB1` triple `TYC 8225-739-1`, three inner-`SB1` binaries accelerating at `36-196 sigma` under wide outer companions, and a `5`-flare + `55 d` `SB1` + `1,376 d` outer-orbit triple (`UCAC4 734-072888`).
 - **Two multi-modality radial-velocity and flaring-disk discoveries:** Extreme-XP high-latitude star `LSPM J1029+5329` (`DR4 848831124197763072`) exhibiting a coherent `120.4 km/s` (`abbe_rv = 0.43`) epoch-RV swing not yet fitted in `nss_two_body_orbit`, and anonymous hot blue flaring warm-IR disk star `DR4 465901082862605952` (`W1 - W3 = +2.77 mag`, `ZTF dr = 1.53 mag`).
 - **Six coherent all-sky anomaly populations and RVS coherence vetting:** Residual-space clustering splits out a `100.0%` non-VSX compact hypervelocity white-dwarf population, while radial-velocity forensics demonstrates that uncorrelated full-window (`1,473-1,720 km/s`) RVS template-mismatch scatter is cleanly separated from true orbits via `abbe_rv < 0.85`.
@@ -21,11 +23,11 @@ Scaling our multi-table Gaia DR4 survey past one million all-sky stars (`1,259,5
 
 ### 1.1 Twelve Visually Verified All-Sky Discoveries
 
-Multi-archive vetting across `gaiadr4.nss_two_body_orbit`, `vari_rad_vel_statistics`, `bh_two_body_orbit`, `gaiadr3.gaia_source`, `10"` neighbor cones, `SIMBAD`, `AAVSO VSX`, `ZTF DR23`, and visually inspected `LS-DR10`/`PS1-gri`/`DSS2-Red` cutouts isolates `12` brand-new discoveries (`4` uniquely from the one-million-star sweep; Table 1):
+Multi-archive vetting across `gaiadr4.nss_two_body_orbit`, `vari_rad_vel_statistics`, `bh_two_body_orbit`, `gaiadr3.gaia_source`, `10"` neighbor cones, `SIMBAD`, `AAVSO VSX`, `ZTF DR23`, and visually inspected `LS-DR10`/`PS1-gri`/`DSS2-Red` cutouts isolates `12` discoveries (`4` uniquely from the one-million-star sweep; Table 1):
 
 | Discovery Group | Gaia DR4 Source IDs | Key Verified Observables |
 | :--- | :--- | :--- |
-| 4 Dark `AstroSpectroSB1` Red-Giant Binaries | `5692552132327647104`, `141718424526008704`, `5711670577948454528`, `504849044591964288` | `G = 13.0-13.9`, `P = 715-1,326 d`, `gof = -0.52` to `-0.10`, `a_0/a_1 = 1.06-1.34`, exact `M_2 = 1.41-2.16 M_sun` (`0` SIMBAD refs) |
+| 4 Dark `AstroSpectroSB1` Red-Giant Binaries | `5692552132327647104`, `141718424526008704`, `5711670577948454528`, `504849044591964288` | `G = 13.0-13.9`, `P = 715-1,326 d`, `gof = -0.52` to `-0.10`, `a_0/a_1 = 1.06-1.34`, `M_2 = 1.41-2.16 M_sun` for assumed `M_1 = 1.0-1.5 M_sun` (`0` SIMBAD refs) |
 | 6 Hierarchical Triples & Accelerators | `4631496645276178048`, `5513105856072463616`, `5349715541970463616`, `1836066637519099008`, `4503161235769647104`, `2177446959071525632` | `G = 10.8-13.7`; `0.5"` `eRASS1` X-ray `SB2SB1` triple (`5513105856072463616`); `36-196 sigma` outer accelerations; `5`-flare triple |
 | Coherent RV Extreme-XP Binary | `848831124197763072` (`LSPM J1029+5329`) | `G = 13.90`, `b = +52.9 deg`, `120.4 km/s` coherent RV swing (`abbe_rv = 0.43`, `50` epochs, `SNR = 24.0`) + XP outlier |
 | Hot Blue Flaring Warm-IR Disk Star | `465901082862605952` | `G = 16.32`, `BP-RP0 = +0.06`, `2` Gaia flares (`-0.47 mag`), `ZTF dr = 1.53 mag`, `W1 - W3 = +2.77 mag` (`15` W3 frames), `0` SIMBAD |
@@ -72,7 +74,7 @@ For joint `AstroSpectroSB1` orbits with inclination `i`, semi-amplitude `K_1`, e
 ### 3.2 Blind Control Recovery and Synthetic Benchmarks
 
 Evaluated with all control labels strictly withheld from training (Figure 3):
-- **Blind 25-Control Scorecard (`p99 = 1.225`, `p99.5 = 1.480`, `p99.9 = 2.384`):** Recovers **`20/25` (`80.0%`) at `1%` FPR** and `12/25` (`48.0%`) at `0.1%` FPR. Shared 15 controls rise monotonically across `AS-025 -> AS-026 -> AS-027` (`7/15 -> 10/15 -> 12/15`), and shared 20 controls rise `11/20 -> 16/20`, unlocking `Gaia-BH4` (`99.39%`), `2M0521+4359`, `TV Col`, `EX Hya`, and `AE Aqr`.
+- **Blind 25-Control Scorecard (`p99 = 1.225`, `p99.5 = 1.480`, `p99.9 = 2.384`):** Recovers **`20/25` (`80.0%`) at `1%` FPR** and `12/25` (`48.0%`) at `0.1%` FPR. Shared 15 controls (reused to tune each version, so no longer blind) rise across `AS-025 -> AS-026 -> AS-027` (`7/15 -> 10/15 -> 12/15`), and shared 20 controls rise `11/20 -> 16/20`, unlocking `Gaia-BH4` (`99.39%`), `2M0521+4359`, `TV Col`, `EX Hya`, and `AE Aqr`.
 - **8-Class Synthetic Stress Test (`4,000` injections):** All `6/6` astrophysical classes achieve **`100.0%` recovery at `1%` FPR and `94.2%-100.0%` at `0.1%` FPR** (`6_MagWD` reaching `99.6%` at `0.1%` FPR), while both injected artifact traps (`AS-023` G-only and low-SNR RVS phantoms) remain locked at `0.0%` at `0.1%` FPR.
 
 ![Figure 3: Evolution of synthetic archetype recovery across studies AS-025 through AS-027 and blind 25-control scorecard](figures/fig1_weirdzone_v6_evolution_and_controls.png)
