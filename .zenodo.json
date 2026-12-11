@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 Anomaly Candidates Across 1.26 Million Stars: Red Giants with Massive Companions, Hierarchical Triple Solutions, and Six Anomaly Populations (AS-027)",
   "upload_type": "dataset",
-  "description": "An anomaly search of 1,259,580 Gaia DR4 stars across 16 archive tables highlights 12 objects: four red giants whose combined astrometric and velocity orbits imply companions of about 1.4 to 2.2 solar masses for assumed giant masses, six Gaia DR4 triple or acceleration solutions, a nearby M dwarf with a coherent 120 km/s velocity swing, and a blue flaring star with an infrared excess. The red-giant photocentre ratios above 1 are unphysical and reflect a parallax offset, so they cannot show that the companions are dark; a faint stellar companion fits equally well. The triple orbits are Gaia DR4 catalogue solutions, two of the stars are known Gaia DR3 binaries, and control recovery is measured on controls reused from earlier versions. The study also sets an Abbe-statistic cut that separates real velocity orbits from template-mismatch scatter in Gaia RVS epoch data. Version 1.2.0 (2026-12-09) carries the revised title and summary and a table of objects relabelled or annotated after standard checks. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-027/",
+  "description": "An anomaly search of 1,259,580 Gaia DR4 stars across 16 archive tables highlights 12 objects: four red giants whose combined astrometric and velocity orbits imply companions of about 1.4 to 2.2 solar masses for assumed giant masses, six Gaia DR4 triple or acceleration solutions, a nearby M dwarf with a coherent 120 km/s velocity swing, and a blue flaring star with an infrared excess. The red-giant photocentre ratios above 1 are unphysical and reflect a parallax offset, so they cannot show that the companions are dark; a faint stellar companion fits equally well. The triple orbits are Gaia DR4 catalogue solutions, two of the stars are known Gaia DR3 binaries, and control recovery is measured on controls reused from earlier versions. The study also sets an Abbe-statistic cut that separates real velocity orbits from template-mismatch scatter in Gaia RVS epoch data. Version 1.3.0 (2026-12-11) adds a catalogue audit notice: 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3; 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-027/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -25,5 +25,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

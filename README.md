@@ -9,6 +9,8 @@
 
 > **Standard checks notice (9 December 2026).** 1 object is relabelled after standard astronomical checks; a note is added for 1 object. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.2.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3; 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Abstract
 
 
@@ -127,4 +129,17 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | Gaia DR4 source ID | Name in this study | Status | Note |
 | --- | --- | --- | --- |
 | `141718424526008704` | Dark-Giant DR4 008704 | **Known Object (Independent Recovery)** (was Gold Discovery) | The photocentre ratio a0/a1 = 1.16 exceeds the physical limit of 1, which points to a parallax offset, so it does not show that the companion is dark. This star is in the Mueller-Horn et al. (2026, A&A 709, A62) catalogue of Gaia DR3 dormant compact-object binary candidates (red giant sample), which infers a companion of 2.97 (+2.29, -1.29) solar masses from the Gaia DR3 velocity scatter. |
-| `1836066637519099008` | Triple DR4 099008 | Unchanged: Gold Discovery | The orbit and acceleration are Gaia DR4 catalogue solutions (Gaia Collaboration 2026). A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `1836066637519099008` | Triple DR4 099008 | Unchanged: Gold Discovery | The orbit and acceleration are Gaia DR4 catalogue solutions (Gaia Collaboration 2026). This position is in the Kostov et al. (2025, ApJS 279, 50) list of TESS targets selected by machine learning for possible eclipses; that list is not a catalogue of confirmed eclipsing binaries (corrected 11 December 2026). |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object is now listed as an independent recovery, because it was reported earlier by other researchers or already has the same orbit in Gaia DR3; 2 objects get a correction or a credit to earlier catalogue entries, with their status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `5513105856072463616` | TYC 8148-729-1 | **Known Object (Independent Recovery)** (was Gold Discovery) | Gaia DR3 already lists both orbits of this system: a double-lined spectroscopic orbit of 11.30 days and an astrometric orbit of 1,100 days (Gaia Collaboration, Arenou et al. 2023). The X-ray match is reported here. |
+| `4631496645276178048` | TIC 263176654 | Gold Discovery | Catalogued in SIMBAD as the high proper-motion star L 11-3. |
+| `5349715541970463616` | TYC 8225-739-1 | Gold Discovery | Gaia DR3 already lists an astrometric orbit with a period of 306.9 days for this star (Gaia Collaboration, Arenou et al. 2023), which is the outer orbit of the triple. The 22.7 day inner orbit is reported here. |
+
