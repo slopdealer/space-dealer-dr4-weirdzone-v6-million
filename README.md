@@ -3,7 +3,7 @@
 > **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
 
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
-**Study ID:** `AS-027` | **Paper:** https://slopdealer.com/research/papers/as-027/ | **Zenodo DOI:** [10.5281/zenodo.24930466](https://doi.org/10.5281/zenodo.24930466) (Concept: [10.5281/zenodo.24930465](https://doi.org/10.5281/zenodo.24930465)) | **Published:** 2026-12-07
+**Study ID:** `AS-027` | **Paper:** https://slopdealer.com/research/papers/as-027/ | **Zenodo DOI (latest version):** [10.5281/zenodo.24930465](https://doi.org/10.5281/zenodo.24930465) | **Published:** 2026-12-07
 
 > **Literature update (9 December 2026).** Prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#literature-update-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.2.0 predate this notice.
 
