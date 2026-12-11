@@ -145,7 +145,7 @@ Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object
 
 ## Proper-motion SIMBAD recheck (11 December 2026)
 
-Propagating the Gaia DR4 position for `4631496645276178048` to J2000 recovered SIMBAD `L 11-3` (`PM*`, 1 reference) at `0.0024988"`; the published-coordinate lookup had returned no match. The Gold-12 and Stage 5 rows now carry this counterpart, and the summary reports seven rather than eight Gold rows with zero SIMBAD references. The measured properties, rank and earlier halo-survey credit are unchanged. Machine-readable check: `data/proper_motion_simbad_recheck_20261211.csv`.
+Propagating the Gaia DR4 position for `4631496645276178048` to J2000 recovered SIMBAD `L 11-3` (`PM*`, 1 reference) at `0.0024988"`; the published-coordinate lookup had returned no match. The Gold-12 and Stage 5 rows now carry this counterpart, and the summary reports seven rather than eight Gold rows with zero SIMBAD references. The Stage 5 low-reference flag is named `simbad_nbref_le_1`; it remains true here because the criterion is `SIMBAD nbref <= 1`, despite the SIMBAD identifier. The measured properties, rank and earlier halo-survey credit are unchanged. Machine-readable check: `data/proper_motion_simbad_recheck_20261211.csv`.
 
 | Gaia DR4 source ID | SIMBAD identifier | Type | References | J2000 lookup position (deg) | Separation (arcsec) |
 | --- | --- | --- | ---: | --- | ---: |

@@ -177,24 +177,6 @@ def main():
           and "SELF_AUDIT_1M_FLARE_SIGN_BUG" in cats and "BLIND_NON_VSX_VALIDATION" in cats,
           f"{len(trap_rows)} documented forensic traps and blind validations across {len(cats)} categories")
 
-    # 17. Proper-motion SIMBAD counterpart and zero-reference count are current.
-    corrected = [r for r in gold_rows if r["source_id"] == "4631496645276178048"]
-    corrected_auto = [r for r in read_csv_rows(DATA / "wz6_stage5_autopsy_table.csv") if r["source_id"] == "4631496645276178048"]
-    pm_rows = read_csv_rows(DATA / "proper_motion_simbad_recheck_20261211.csv")
-    zero_refs = sum(1 for r in gold_rows if int(r["simbad_refs"]) == 0)
-    pm_ok = (len(corrected) == len(corrected_auto) == len(pm_rows) == 1
-             and corrected[0]["simbad_id"] == "L 11-3" and corrected[0]["simbad_refs"] == "1"
-             and corrected_auto[0]["simbad_id"] == "L 11-3" and corrected_auto[0]["simbad_otype"] == "PM*"
-             and corrected_auto[0]["simbad_nbref"] == "1" and corrected_auto[0]["simbad_sep_as"] == pm_rows[0]["simbad_separation_arcsec"]
-             and abs(float(pm_rows[0]["simbad_separation_arcsec"]) - 0.0024988005786604) < 1e-12
-             and zero_refs == sm["gold_simbad_zero_refs"] == 7)
-    check(17, "proper_motion_simbad_counterpart", pm_ok, f"L 11-3 PM*, 1 ref, 0.0024988 arcsec; zero-ref Gold={zero_refs}")
-
-    # 18. Stage 5 low-reference flag equals the explicit SIMBAD nbref <= 1 criterion.
-    autopsy_rows = read_csv_rows(DATA / "wz6_stage5_autopsy_table.csv")
-    lowref_ok = all((r["simbad_nbref_le_1"] == "True") == (int(float(r["simbad_nbref"])) <= 1) for r in autopsy_rows)
-    check(18, "simbad_low_reference_flag", lowref_ok, f"{sum(r['simbad_nbref_le_1'] == 'True' for r in autopsy_rows)}/{len(autopsy_rows)} rows satisfy nbref <= 1")
-
     # 15. All 3 publication PNG figures present and valid PNG headers
     req_figs = [
         "fig1_weirdzone_v6_evolution_and_controls.png",
@@ -216,6 +198,25 @@ def main():
                 hygiene_bad.append(f"{fp.name}:{tok}")
     check(16, "public_hygiene_and_zero_spend", len(hygiene_bad) == 0 and sm["paid_api_spend_usd"] == 0.0,
           f"hygiene_issues={len(hygiene_bad)}, paid_api_spend=${sm['paid_api_spend_usd']:.2f}")
+
+    # 17. Proper-motion SIMBAD counterpart and zero-reference count are current.
+    corrected = [r for r in gold_rows if r["source_id"] == "4631496645276178048"]
+    corrected_auto = [r for r in read_csv_rows(DATA / "wz6_stage5_autopsy_table.csv") if r["source_id"] == "4631496645276178048"]
+    pm_rows = read_csv_rows(DATA / "proper_motion_simbad_recheck_20261211.csv")
+    zero_refs = sum(1 for r in gold_rows if int(r["simbad_refs"]) == 0)
+    pm_ok = (len(corrected) == len(corrected_auto) == len(pm_rows) == 1
+             and corrected[0]["simbad_id"] == "L 11-3" and corrected[0]["simbad_refs"] == "1"
+             and corrected_auto[0]["simbad_id"] == "L 11-3" and corrected_auto[0]["simbad_otype"] == "PM*"
+             and corrected_auto[0]["simbad_nbref"] == "1" and corrected_auto[0]["simbad_sep_as"] == pm_rows[0]["simbad_separation_arcsec"]
+             and abs(float(pm_rows[0]["simbad_separation_arcsec"]) - 0.0024988005786604) < 1e-12
+             and zero_refs == sm["gold_simbad_zero_refs"] == 7)
+    check(17, "proper_motion_simbad_counterpart", pm_ok, f"L 11-3 PM*, 1 ref, 0.0024988 arcsec; zero-ref Gold={zero_refs}")
+
+    # 18. Stage 5 low-reference flag equals the explicit SIMBAD nbref <= 1 criterion.
+    autopsy_rows = read_csv_rows(DATA / "wz6_stage5_autopsy_table.csv")
+    lowref_ok = all((r["simbad_nbref_le_1"] == "True") == (int(float(r["simbad_nbref"])) <= 1) for r in autopsy_rows)
+    check(18, "simbad_low_reference_flag", lowref_ok, f"{sum(r['simbad_nbref_le_1'] == 'True' for r in autopsy_rows)}/{len(autopsy_rows)} rows satisfy nbref <= 1")
+
 
     passed = sum(1 for _, _, ok, _ in results if ok)
     total = len(results)
