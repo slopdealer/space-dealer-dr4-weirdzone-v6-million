@@ -1,23 +1,24 @@
 {
   "study_id": "AS-027",
   "version": "WeirdZone v6",
-  "file_count": 16,
+  "file_count": 17,
   "files": {
     "data/as027_artifact_traps_and_validations.csv": "be68b9ba9fa3036a9bea87d7cbf3721f88747b79015819fd985ee83e2d5be5d2",
-    "data/as027_gold_12_discoveries.csv": "cd455b6b9a22e550a92065f2d899a4c8cc9bc192304cb720d12220ec9be48684",
-    "data/as027_summary_metrics.json": "78c76de98fc054049c3cf2227a39c4e469677f4e630dd54471b605fae57c73c1",
+    "data/as027_gold_12_discoveries.csv": "99bd1e0afd85897f7e7d913215db2c7f2b49223007e7d660511531f40bc66d11",
+    "data/as027_summary_metrics.json": "fc99c34fb1a36abaf451470898ebe2e3858367d77e774431aa760f165a14e02b",
     "data/wz6_allsky_weird_islands.csv": "7dd9dcf8aeb4bfd41d17c6d3eacbb0a152e7f271bbbe9acf397ac3a19d3a5b3e",
     "data/wz6_blind_25_controls_scorecard.csv": "52b4e6651a37f4a4df359b88240e9ed97e5d5a0a8a3e0ed2efae76341f5dad73",
     "data/wz6_million_sweep_summary.json": "4d018875ec9b92774c1aaa87f54533d84fa4064d8a2bfe299eda39a1bdfd83ce",
     "data/wz6_stage4_summary.json": "7172f9b8e027faa4f87ffc569502aa8bc104e84a12b9f9908dac910ceb6c5cac",
-    "data/wz6_stage5_autopsy_table.csv": "017004b15dc82acbd9f238606bc7dfddffa39441f825bec1f992dd1356d767d8",
+    "data/wz6_stage5_autopsy_table.csv": "2daf89779c122dd3dd5a66e090367323476e2d249b6bf031b9641f68b244426e",
     "data/wz6_synthetic_8class_benchmark.csv": "20baed0417589439e7b7722cbdc572cc60de7d43b4bdac8bc893fb138a9f6f29",
     "data/wz6_v4_v5_v6_synthetic_evolution.csv": "d1a0c4fc7a84dae4d5f980924f28b766c1fb7596860b544d4d42e5614923101f",
     "figures/fig1_weirdzone_v6_evolution_and_controls.png": "d7339293ec15c11b2e09de617a4863e470767679223575a2528d0e40467cc2c3",
     "figures/fig2_weirdzone_v6_six_islands_and_million_discoveries.png": "7393779c0774f74dd6f8fc6c247ac094a71ba504f34b2d134e046671cda4da9f",
     "figures/gold12_cutout_contact_sheet.png": "acab3d9459e7d22c425a83dfed79ca4dc27f6f89317793b2440121a75c395cc0",
-    "README.md": "568bffbe91ca99cbf1ca286f706e78b68bdd5634325a2cec47cc444448df3d6d",
-    "verify_as027.py": "eb92898a455fc0fa8801415edac071ddcfdfceb1abd989414f276de113221ff9",
-    "data/catalogue_audit_20261211.csv": "6edcea8fd4bb33385fa8da8845708565302a52c0ad2bb383089a5abb607371b6"
+    "README.md": "e3e68f472092a76b4fdfb009ddb092bd3c051ba822367a086a66081da5b3238d",
+    "verify_as027.py": "9edd3d67b17ce877240cbb43875d120aab644b906861684b018ed5d7cd33fa46",
+    "data/catalogue_audit_20261211.csv": "76161228866ad4c0f0559131f8d74617ebe09cd277e787ee94e4ddd106d80ce0",
+    "data/proper_motion_simbad_recheck_20261211.csv": "eb173b9d6770edb0aeb659b3245a37c6d42c4beb3f36d3e5a952a3177990f985"
   }
 }

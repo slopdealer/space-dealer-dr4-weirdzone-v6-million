@@ -1,4 +1,4 @@
 gaia_dr4_source_id,name_in_study,status_before,status_now,note
 5513105856072463616,TYC 8148-729-1,Gold Discovery,Known Object (Independent Recovery),"Gaia DR3 already lists both orbits of this system: a double-lined spectroscopic orbit of 11.30 days and an astrometric orbit of 1,100 days (Gaia Collaboration, Arenou et al. 2023). The X-ray match is reported here."
-4631496645276178048,TIC 263176654,Gold Discovery,Gold Discovery,Catalogued in SIMBAD as the high proper-motion star L 11-3.
+4631496645276178048,TIC 263176654,Gold Discovery,Gold Discovery,"SIMBAD identifies the high-proper-motion star L 11-3 (PM*, 1 reference) at 0.0024988 arcsec after propagating the Gaia DR4 position to J2000. The TIC 263176654 halo-survey listing remains credited."
 5349715541970463616,TYC 8225-739-1,Gold Discovery,Gold Discovery,"Gaia DR3 already lists an astrometric orbit with a period of 306.9 days for this star (Gaia Collaboration, Arenou et al. 2023), which is the outer orbit of the triple. The 22.7 day inner orbit is reported here."
